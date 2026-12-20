@@ -1,0 +1,14 @@
+root
+admin
+administrator
+msfadmin
+user
+service
+guest
+ftp
+anonymous
+test
+games
+sys
+postgres
+mysql

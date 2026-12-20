@@ -1,0 +1,7 @@
+# Saídas geradas durante os testes (mantenha apenas screenshots curados)
+images/*.txt
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.swp
